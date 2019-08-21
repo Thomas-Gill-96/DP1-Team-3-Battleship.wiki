@@ -1,10 +1,10 @@
 # DP1 Team 3 - Battleship
 
-1. Overview of the gameplay
-2. Game screens and flow
-3. User interface
-4. Gameplay
-5. Assets
+1. [Overview of the gameplay](#Overview-of-the-gameplay)
+2. [Game screens and flow](#Game-screens-and-flow)
+3. [User interface](#User-interface)
+4. [Gameplay](#Gameplay)
+5. [Assets](#Assets)
 
 ## Overview of the gameplay
 
