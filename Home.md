@@ -9,7 +9,8 @@
 ## Overview of the gameplay
 
 ## Game screens and flow
-
+The game will start on a main screen, promoting the game title and concept art of battleships in the background. There is also a number of options the player may select from the main menu locate on the main screen. There are three(3) options to select from. First option is to play the game. The game will prompt both player to enter their names and then launch the main game. The second option is to change the settings of the game. This option will open up the options menu to modify the sound and brightness of the game. The third option is to quit the game.
+The main game 
 ## User interface
 
 ## Gameplay
