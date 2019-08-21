@@ -1,1 +1,1 @@
-[Game Flow](https://github.com/Thomas-Gill-96/DP1-Team-3/wiki)
+[Game Flow](#game-flow)
