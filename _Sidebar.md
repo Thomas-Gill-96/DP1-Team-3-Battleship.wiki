@@ -1,1 +1,1 @@
-Home
+[Game FLow](https://github.com/Thomas-Gil-96/DP1-Team-3/wiki)
