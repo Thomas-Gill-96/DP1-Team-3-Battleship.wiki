@@ -1,1 +1,1 @@
-[Game Flow](#game-flow)
+[Game screens and flow](#Game-screens-and-flow)
