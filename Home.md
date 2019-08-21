@@ -1,4 +1,4 @@
-# DP1 Team 3 - Battleship Overview
+# DP1 Team 3 - Battleship
 
 1. Overview of the gameplay
 2. Game screens and flow
