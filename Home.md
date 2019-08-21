@@ -32,7 +32,7 @@ In Game
 * Display exit button to go back to main menu.
 * Show a bullet when a ship hits another ship.
 * Increase player score when player hits AI ship.
-* Increase AI score when player hits player ship.
+* Increase AI score when AI hits player ship.
 * User can pick a spot on the grid to attack.
 
 End Screen
