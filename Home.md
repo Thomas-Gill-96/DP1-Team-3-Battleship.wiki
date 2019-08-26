@@ -1,10 +1,10 @@
 # DP1 Team 3 - Battleship
 
-1. Overview of the gameplay
-2. Game screens and flow
-3. User interface
-4. Gameplay
-5. Assets
+1. [Overview of the gameplay](#Overview-of-the-gameplay)
+2. [Game screens and flow](#Game-screens-and-flow)
+3. [User interface](#User-interface)
+4. [Gameplay](#Gameplay)
+5. [Assets](#Assets)
 
 ## Overview of the gameplay
 The Battleship game was created a long time ago and it has origins of a French Game called L'Attaque which was played during World War I. After the first commercial version of the game was released in The US, many of other versions was published in the 1930s and 1940s. The game was originally designed to play with pre-printed pads of paper, then it was developed to plastic boards and pegs version and finally became computer game in 1979. It is such a famous game that it inspired other people to create a Battleship science fiction movie. For developing a digital version of Battleship game, it is planned to develop on .Net framework platform and code using C# language. The visual style and audio style will use the resource of SwinGame Library. The players can easily interact with the game through the SwinGame Interface Window. 
