@@ -8,6 +8,7 @@
 6. [D6](#D6)
 7. [D7](#D7)
 8. [D8](#D8)
+9. [Extension Ideas](#Extension-Ideas)
 
 ## D1
 The trello board for the BattleShip project has been created and can be found here: https://trello.com/b/12CxMaQU/battleship-project
@@ -23,3 +24,5 @@ https://github.com/Thomas-Gill-96/DP1-Team-3-Battleship
 
 ## D8
 The existing base code for the Battleship project has a moderate amount of documenting in the form of comments throughout each source file. Every source file does consist of some level of commenting. Many key functions have been explained well though there are still several items that should be commented for easier reading. As the team converts this code into c#, we will also need to be wary of which areas lack documentation. If appropriate comments have already been made in the base code we can simply use them in the reformed code. However, the team must be wary of making any changes to functions or groups of code that already have existing comments to ensure they remain consistent. Additionally, if we believe some sections should be documented more than the existing code, we will be able to make these changes.
+
+## Extension Ideas
