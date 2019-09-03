@@ -10,6 +10,9 @@
 8. [D8](#D8)
 
 ## D1
+The trello board for the BattleShip project has been created and can be found here: https://trello.com/b/12CxMaQU/battleship-project
 
+The columns we will used need to be decided upon during our next meeting.
 
 ## D2
+The toggl team project has been created and can be found here: https://toggl.com/app/team/3629663
