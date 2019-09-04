@@ -37,9 +37,10 @@ For this specific project that is coded in C#, our group follows the Programming
 
 This file is responsible for creating the splash and explosion animation in the game.
 * Startup.txt
+
 This file is responsible for the animation at the start of the game. The SwinGame splash screen animation.
-Bundles folder
-FileDialog.txt
+### Bundles folder
+* FileDialog.txt
 This file is responsible for the program to access the files needed for the game such as images, fonts, sounds.
 Splash.txt
 This file loads all the resources needed by the splash screen. The splash screen is the load up screen during the startup of the program
