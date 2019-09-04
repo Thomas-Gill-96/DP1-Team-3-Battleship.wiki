@@ -33,7 +33,8 @@ For this specific project that is coded in C#, our group follows the Programming
 ## D6
 ### Resources Folder
 ### Animations Folder
-* Splash.txt
+* Splash.txt.
+
 This file is responsible for creating the splash and explosion animation in the game.
 * Startup.txt
 This file is responsible for the animation at the start of the game. The SwinGame splash screen animation.
