@@ -31,6 +31,120 @@ The link to Coding Standards and Best Practise: https://www.aversan.com/coding-s
 For this specific project that is coded in C#, our group follows the Programming Guide from Microsoft in the following link:  https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions .
 
 ## D6
+Resources Folder
+Animations Folder
+Splash.txt
+This file is responsible for creating the splash and explosion animation in the game.
+Startup.txt
+This file is responsible for the animation at the start of the game. The SwinGame splash screen animation.
+Bundles folder
+FileDialog.txt
+This file is responsible for the program to access the files needed for the game such as images, fonts, sounds.
+Splash.txt
+This file loads all the resources needed by the splash screen. The splash screen is the load up screen during the startup of the program
+
+Fonts folder
+Arial.ttf
+Cour.ttf
+Ffaccess.ttf
+Maven_pro_refular.ttf
+These files each have different fonts that you can install into your computer which will be accessed and used by the program.
+
+Images folder
+Deploy.jpg
+This is the background of the game during deploy stage. This displays all your ships you can deploy on the board as well as the board to deploy your ships
+deploy_button_hl.png
+This is a button used to deploy a ship. This is an overlay button on each ship.
+deploy_dir_button_horiz
+This picture highlights the right arrow indicating that the ship direction is horizontal when you deploy
+deploy_dir_button_vert.png
+This picture highlights the up arrow indicating that the ship direction is vertical when you deploy
+deploy_play_button.png
+Once all your ships have been deployed, this button will start the game
+deploy_randomize_button.png
+This button will randomize the deployment positions of your ships.
+discover.jpg
+This picture is the background of the battle stage. This displays you and your opponents board and the scores of the game
+explosion.png
+This picture is used to create an explosion animation when a ship is hit.
+fdFile.png
+This file is not used
+fdFolder.png
+This file is not used
+FileDialog_Active.png
+This file is not used
+FileDialog_Background.png
+This file is not used
+FileDialog_Inactive.png
+This file is not used
+FileDialog_Scroll.png
+This file is not used
+FileDialog_ScrollSmall.png
+This file is not used
+loader_empty.png
+During the start of the startup load screen, this image will display indicating that the game is starting to load
+loader_full.png
+During the end of the startup load screen, this image will display indicating that the game is almost finished loading.
+main_page.jpg
+This is the background for the main menu page
+ship_deploy_horiz_1.png
+ship_deploy_horiz_2.png
+ship_deploy_horiz_3.png
+ship_deploy_horiz_4.png
+ship_deploy_horiz_5.png
+These images are ships varying in size from 1 block to 5 blocks in the horizontal direction
+ship_deploy_vert_1.png
+ship_deploy_vert_2.png
+ship_deploy_vert_3.png
+ship_deploy_vert_4.png
+ship_deploy_vert_5.png
+These images are ships varying in size from 1 block to 5 blocks in the vertical direction
+splash.png
+This picture is used to create a splash animation when a shot is missed.
+SplashBack.png
+This picture is the background of the startup screen when the program is opened.
+Swinburne.jpg
+A logo of Swinburne university. This file is not used
+SwinGameAni.jpg
+This file is not used
+SwinGameAni.png
+This file is not used
+Animations for the swingame program
+
+Panels folder
+Filedialog.txt
+This file loads up other files to create panels
+
+Sounds folder
+Error.wav
+During ship deployment phase, this file is played when you try to deploy a ship on top of another ship. During play phase, this file is played when you try to hit a location that has already been hit.
+Hit.wav
+This sound file is played when a ship has been hit.
+Horrordrone.mp3
+This file is the background music for the main menu screen. It is played after the program is loaded from startup.
+Lose.wav
+This sound file is played when you lose the game
+Sink.wav
+This sound file is played when a ship is fully destroyed
+SwinGameStart.ogg
+This file is first played when you open the program during the loading screen
+
+
+SwinGameStart.wav
+This file is not used in the program
+Watershot.wav
+This sound file is played when a shot is missed
+Winner.wav
+This sound file is played when you win the game.
+
+
+Highscores.txt	
+This file records the top 10 high scores.
+swinGame.icns
+This is the apple version of the image of the icon for the program
+
+SwinGame.ico
+This is an image of the icon for the program
 
 
 
