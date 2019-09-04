@@ -15,7 +15,7 @@ The trello board for the BattleShip project has been created and can be found he
 
 The columns we will used need to be decided upon during our next meeting.
 
-## D2 Toggle Project
+## D2 Toggl Project
 The toggl team project has been created and can be found here: https://toggl.com/app/team/3629663
 
 ## D3 VB.Net Code on Github
