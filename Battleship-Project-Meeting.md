@@ -31,7 +31,6 @@ The link to Coding Standards and Best Practise: https://www.aversan.com/coding-s
 For this specific project that is coded in C#, our group follows the Programming Guide from Microsoft in the following link:  https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions .
 
 ## D6 List of Files
-### Resources Folder
 ### Animations Folder
 * Splash.txt.
 
