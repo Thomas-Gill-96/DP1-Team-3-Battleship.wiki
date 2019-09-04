@@ -21,6 +21,11 @@ The toggl team project has been created and can be found here: https://toggl.com
 ## D3
 The base code for the Battleship project has been uploaded as can be seen in the group repository:
 https://github.com/Thomas-Gill-96/DP1-Team-3-Battleship
+## D4
+After doing research on tools that can convert VB (Visual Basic) to C# (C Sharp) codes, telerik online tool has been chosen by our group to do the conversion. It is a free online tool supported Progress Company and this website is built with Kendo UI, which can create a high-quality conversion and an easy-to-use interface. 
+(Reference: http://converter.telerik.com/Home/About ).
+In addition, there are other alternative for converting code from different language such as adding code converter extension on Visual Studio. However, considering the way of using online tool Telerik is more convenient for the whole team, we have finalised to this solution.
+## D5
 
 ## D7
 A list of errors has been made based of what can be obviously found. There is a great likelihood that there are more errors and some of the found ones are not actually errors, mostly which are potential bug fixes. Some of the code has been commented out in some sections, indicating either errors or TO-DO segments.
