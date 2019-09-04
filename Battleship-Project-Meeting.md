@@ -23,7 +23,7 @@ The base code for the Battleship project has been uploaded as can be seen in the
 https://github.com/Thomas-Gill-96/DP1-Team-3-Battleship
 
 ## D7
-A list of errors has been made based of what can be obviously found. There is a great likelihood there are more errors and some of the found ones are doubtful, mostly which are potential bug fixes. Some of the code has been commented out in some sections, indicating either errors or TO-DO segments.
+A list of errors has been made based of what can be obviously found. There is a great likelihood that there are more errors and some of the found ones are not actually errors, mostly which are potential bug fixes. Some of the code has been commented out in some sections, indicating either errors or TO-DO segments.
 The list of errors can be found on the Trello board here: https://trello.com/b/12CxMaQU/battleship-project
 
 ## D8
