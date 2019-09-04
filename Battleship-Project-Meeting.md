@@ -22,6 +22,10 @@ The toggl team project has been created and can be found here: https://toggl.com
 The base code for the Battleship project has been uploaded as can be seen in the group repository:
 https://github.com/Thomas-Gill-96/DP1-Team-3-Battleship
 
+## D7
+A list of errors has been made based of what can be obviously found. There is a great likelihood there are more errors and some of the found ones are doubtful, mostly which are potential bug fixes. Some of the code has been commented out in some sections, indicating either errors or TO-DO segments.
+The list of errors can be found on the Trello board here: https://trello.com/b/12CxMaQU/battleship-project
+
 ## D8
 The existing base code for the Battleship project has a moderate amount of documenting in the form of comments throughout each source file. Every source file does consist of some level of commenting. Many key functions have been explained well though there are still several items that should be commented for easier reading. As the team converts this code into c#, we will also need to be wary of which areas lack documentation. If appropriate comments have already been made in the base code we can simply use them in the reformed code. However, the team must be wary of making any changes to functions or groups of code that already have existing comments to ensure they remain consistent. Additionally, if we believe some sections should be documented more than the existing code, we will be able to make these changes.
 
