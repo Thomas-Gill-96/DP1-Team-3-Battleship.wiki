@@ -26,7 +26,8 @@ After doing research on tools that can convert VB (Visual Basic) to C# (C Sharp)
 (Reference: http://converter.telerik.com/Home/About ).
 In addition, there are other alternative for converting code from different language such as adding code converter extension on Visual Studio. However, considering the way of using online tool Telerik is more convenient for the whole team, we have finalised to this solution.
 ## D5
-
+It is essential to have a clear coding standard that all members will follow in the process of developing this Battleship project. The coding standard brings many benefits such as code integration, maintenance, minimum communication between team members and so on. The common aspects of coding standard including Naming Conventions, Formatting and Indentation, Comments and Documentation, Classes functions and Interfaces, Pointer and Reference usage, and Testing (Preference:https://www.valid-computing.com/benefits-of-coding-standards.html). Although, there are many standards from different sources or for different coding languages, it is more important to follow a certain standard for the project and all members agree on that. Following is a good source that our group is using for coding standard. 
+The link to Coding Standards and Best Practise: https://www.aversan.com/coding-standards-and-best-practices-2/ .
 ## D7
 A list of errors has been made based of what can be obviously found. There is a great likelihood that there are more errors and some of the found ones are not actually errors, mostly which are potential bug fixes. Some of the code has been commented out in some sections, indicating either errors or TO-DO segments.
 The list of errors can be found on the Trello board here: https://trello.com/b/12CxMaQU/battleship-project
