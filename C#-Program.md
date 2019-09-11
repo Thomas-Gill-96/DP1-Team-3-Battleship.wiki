@@ -1,0 +1,1 @@
+11/9/19 _ Code successfully converted from VB to C#. Code row builds, compiles and runs the same as before with bug.
