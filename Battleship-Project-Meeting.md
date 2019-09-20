@@ -197,3 +197,4 @@ The existing base code for the Battleship project has a moderate amount of docum
 
 ## Extension Ideas
 * Additional types of attacks with a limited amount of uses. An example of this could be the ability to attack twice in a turn or the ability to attack an entire row/column of the board.
+* Change existing images for hit and miss tiles to more detailed images
