@@ -12,4 +12,4 @@ We modified our project so that it can be opened with visual studio, allowing a 
 
 We also merged our iteration backlog Trello page with our base project page to help us view what tasks need to be completed and by whom. This greatly increased clarity on the current state of the project.
 
-What we could improve for the next iteration is our general communication between team members. Slack is our primary method of communication although we have also made a Facebook Messenger group. 
+What we could improve for the next iteration is our general communication between team members. Slack is our primary method of communication although we have also made a Facebook Messenger group. As some messages were only sent through Slack and some through Facebook, it was more difficult to see everything the team was trying to say. We concluded that turning on Slack notifications and just using that would be a far better approach.
