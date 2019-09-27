@@ -7,6 +7,9 @@ We have also added a few minor features into the C# code including a new and cle
 
 # Process Retrospective
 In this iteration, we were able to identify many processes that worked well for us as well as some that did not.
+
 We modified our project so that it can be opened with visual studio, allowing a much cleaner display of all files. This also enabled us to use visual studios built in tools to help us detect bugs and errors in the code.
+
 We also merged our iteration backlog Trello page with our base project page to help us view what tasks need to be completed and by whom. This greatly increased clarity on the current state of the project.
+
 What we could improve for the next iteration is our general communication between team members. Slack is our primary method of communication although we have also made a Facebook Messenger group. 
