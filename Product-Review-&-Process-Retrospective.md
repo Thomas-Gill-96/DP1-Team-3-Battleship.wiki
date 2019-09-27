@@ -1,6 +1,8 @@
 # Product Review
 Our team has a large amount of progress in terms of converting the Battleship code into bug-free C# code. All of the existing visual basic code has successfully been converted into C# code and can be built and executed. Many bugs have been fixed throughout the process. For example, different difficulties can now be selected in the game menu that change the performance of the AI. Also, the players ships can now be manually placed unto the field instead of being forced to have a random layout. Both of these features were unable to be used in the previous version of this game. There are a few minor bugs that remain that are expected to be completed during the next iteration of the project. 
+
 In addition to bug fixing, our team has been working on improving the existing documentation of the Battleship code. The current version of the code has far more commenting throughout, making it much easier for multiple developers to understand what each section of code does. We are expecting this code analysis to be completed for the next iteration of the project.
+
 We have also added a few minor features into the C# code including a new and clearer font for the menu, as well as a new background image for the game. We also plan on modifying the existing animations for the hit and miss features of the game.
 
 # Process Retrospective
